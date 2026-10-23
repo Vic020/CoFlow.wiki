@@ -9,7 +9,7 @@ CoFlow｜AI 时代的工作协作方式。
 - [[团队协作|Team-Collaboration]]：Timeline、编辑、评论、协作请求和日报。
 - [[常见问题|FAQ]]：访问地址、权限、重复上报和公开内容边界。
 - [部署与备份](https://github.com/Vic020/CoFlow/blob/main/docs/DEPLOYMENT.md)
-- [产品规划](https://github.com/Vic020/CoFlow/projects)
+- [产品规划](https://github.com/users/Vic020/projects/1)
 
 当前正式接入为 Skill 与 HTTP API；CLI、MCP 未来支持。尚无公共托管实例，公网容量和真实异地使用仍需部署者验收。
 

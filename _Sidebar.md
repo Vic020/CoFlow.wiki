@@ -10,6 +10,6 @@
 
 [[常见问题|FAQ]]
 
-[产品规划](https://github.com/Vic020/CoFlow/projects)
+[产品规划](https://github.com/users/Vic020/projects/1)
 
 [发布版本](https://github.com/Vic020/CoFlow/releases)
