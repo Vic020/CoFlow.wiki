@@ -11,6 +11,8 @@
 | Cannot reach localhost | Use the correct machine-local address, or a reachable HTTPS instance URL for a remote Agent. |
 | Cross-site writes rejected | Use the configured frontend origin; ask the operator to check `COFLOW_WEB_ORIGIN` and proxy routing. |
 | Timeout after sending | The result may be uncertain. Check Timeline / the existing source ID before retrying; keep the same `source_id`. |
+| Deleted source ID returns 409 | Review web Trash and let an authorized person decide whether to restore; do not create a replacement source ID. |
+| Shared report unavailable | Check sign-in and current team; deleted or inaccessible content is not shared publicly. |
 | Duplicate reports | Reuse the same work-unit `source_id`, member, and team. |
 | No change in a daily check | No report is expected; unchanged runs stay quiet. |
 | Dates differ between users | Check Personal profile → Profile → Display time zone. |

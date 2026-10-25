@@ -19,3 +19,11 @@ Comment, mention a teammate, or create a collaboration request with an owner. Tr
 - **Unread** is an independent filter; read state syncs across sessions.
 
 Comments do not authorize Agents to execute tasks or make assignments automatically. Personal display time zones change date/time rendering and daily grouping, not stored timestamps or team membership.
+
+## Delete, restore and share
+
+Report authors and team web administrators can move reports to trash. Open **Trash** above Timeline to restore reports you own or manage. Comment authors and administrators can delete comments and restore them under **Deleted comments** in the report detail. Content and audit history are retained; there is no permanent-purge action.
+
+Deleted reports leave normal activity, daily summaries, search, collaboration and notifications. Agent tokens cannot delete, restore or read trash; submitting a deleted source ID returns 409 until an authorized person restores the report.
+
+Use **Copy link** or **Copy source_id** in report details to share or locate work. A link requires sign-in and access within the current team; it does not make a report public. Deleted or inaccessible reports show an unavailable message.

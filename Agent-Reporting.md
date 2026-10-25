@@ -29,3 +29,7 @@ After installation, the Agent can recommend a daily task. It must confirm your c
 If reporting fails, the Skill explains what you need to do next. See [[Troubleshooting|FAQ]].
 
 Canonical files on your instance: `/agent/coflow-report/SKILL.md` and `/agent/openapi.yaml`. [Repository Skill](https://github.com/Vic020/CoFlow/blob/main/skills/coflow-report/SKILL.md) · [HTTP API](https://github.com/Vic020/CoFlow/blob/main/docs/openapi.yaml). CLI and MCP remain planned.
+
+## Deleted work
+
+If a previously used source ID returns 409 because the report was deleted, stop and ask the user to review the web trash. Do not generate another source ID to bypass deletion. Agent tokens cannot delete, restore or inspect trash.

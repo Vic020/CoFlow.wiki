@@ -21,3 +21,5 @@ The time-zone field supports region prefixes, city names, and fuzzy search. Use 
 Choose **Language** directly from the account menu. English and Simplified Chinese apply and save immediately. Interface text changes; your reports, names, comments, and categories keep their original content.
 
 Personal preferences follow your account across teams and sessions. Public/local demos do not expose real account or password editing.
+
+The bottom of the account menu shows the current application version.

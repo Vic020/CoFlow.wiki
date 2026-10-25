@@ -29,3 +29,7 @@
 失败时 Skill 会明确下一步该做什么，见[[故障处理|FAQ-zh-CN]]。
 
 实例提供 `/agent/coflow-report/SKILL.md` 和 `/agent/openapi.yaml`。[仓库 Skill](https://github.com/Vic020/CoFlow/blob/main/skills/coflow-report/SKILL.md) · [API 协议](https://github.com/Vic020/CoFlow/blob/main/docs/openapi.yaml)。CLI／MCP 未来支持。
+
+## 已删除的工作
+
+沿用原 source_id 上报返回「已删除」409 时停止，让用户在网页回收站核对；不要换标识绕过删除。Agent 凭证不能删除、恢复或读取回收站。
