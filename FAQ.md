@@ -1,14 +1,22 @@
-# 常见问题
+# Troubleshooting
 
+[English](FAQ) · [简体中文](FAQ-zh-CN)
 
-**页面有凭证，但 Agent 说未配置？** 页面仅展示凭证元数据；确认已执行首次配置 Prompt，且 Agent 在正确电脑读取指定文件。
+| Symptom | Next step |
+| --- | --- |
+| A credential is listed, but the Agent has no local setup | Run the installation prompt on this device and project. A web credential record cannot verify local installation. |
+| Skill or project binding missing | Use the full command from Report → Agent, or install from Agent credentials. Install the Skill for each Agent that needs it. |
+| 401 | Check expiry, revocation, and membership; install a valid credential for the intended team. |
+| 403 or wrong team/member | Check the account/team and required permission. A read-only token cannot report. Do not switch identities to bypass access. |
+| Cannot reach localhost | Use the correct machine-local address, or a reachable HTTPS instance URL for a remote Agent. |
+| Cross-site writes rejected | Use the configured frontend origin; ask the operator to check `COFLOW_WEB_ORIGIN` and proxy routing. |
+| Timeout after sending | The result may be uncertain. Check Timeline / the existing source ID before retrying; keep the same `source_id`. |
+| Duplicate reports | Reuse the same work-unit `source_id`, member, and team. |
+| No change in a daily check | No report is expected; unchanged runs stay quiet. |
+| Dates differ between users | Check Personal profile → Profile → Display time zone. |
 
-**出现 401／403？** 检查过期、撤销、团队成员资格和授权范围。不要借用他人凭证或浏览器 Cookie 绕过权限。
+Changing a known password is supported; forgotten-password recovery, email verification, automatic invitation emails, and administrator transfer are not available.
 
-**重复上报出现两条？** 检查是否换了 source_id。相同成员、团队和来源标识才会更新原记录。
+Deleting a local token file does not revoke the server credential. Revoke credentials for retired/lost devices in Agent credentials.
 
-**删除本机 token 是否等于撤销？** 不等于。设备停用、丢失或疑似泄露时，应到 Agent 凭证页撤销。
-
-**能找回密码或自动发送邀请邮件吗？** 当前尚未提供邮箱验证、找回密码、自动邮件及管理员转让。
-
-**可以上传日志或截图求助吗？** 仅上传脱敏内容和虚拟数据，排除凭证、Cookie、有效邀请链接、真实团队资料。参见 [贡献约定](https://github.com/Vic020/CoFlow/blob/main/CONTRIBUTING.md) 与 [安全说明](https://github.com/Vic020/CoFlow/blob/main/SECURITY.md)。
+When reporting a bug, use synthetic examples and redact tokens, cookies, invitation links, account emails, and team data. [Issues](https://github.com/Vic020/CoFlow/issues/new/choose) · [Security policy](https://github.com/Vic020/CoFlow/blob/main/SECURITY.md). The canonical Skill includes detailed recovery guidance for validation, TLS, rate limits, server failures, and local checkpoint failures.

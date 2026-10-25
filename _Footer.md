@@ -1,3 +1,3 @@
-CoFlow · MIT License · [源码](https://github.com/Vic020/CoFlow) · [问题反馈](https://github.com/Vic020/CoFlow/issues/new/choose)
+CoFlow · MIT · Source guide **0.1.3** · [Repository](https://github.com/Vic020/CoFlow) · [Report an issue](https://github.com/Vic020/CoFlow/issues/new/choose)
 
-指南对应 v0.1.0。请勿上传凭证或真实团队数据。
+Examples and public demo data are synthetic. Never publish credentials or real team data.

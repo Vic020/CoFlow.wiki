@@ -1,18 +1,21 @@
-# 团队协作
+# Team collaboration
 
-## 手动上报与浏览
+[English](Team-Collaboration) · [简体中文](Team-Collaboration-zh-CN)
 
-- 点击顶部“上报”，在手动页签填写标题、说明、项目、领域、状态与交付链接；最多 20 个链接，可提醒多名成员。
-- Timeline 展示简报、来源 Agent 与交付链接；按项目、领域、成员、Agent、日期筛选，使用快捷范围和重置。
-- 原作者及网页管理员可在详情编辑内容；来源、创建时间和讨论保留。提示简报已有更新时，先保留草稿，再重新打开核对。
-- 日报汇总基于原始简报统计交付、阻塞、链接和待办协作，可回到原文讨论。
+## Reports and focused views
 
-状态为进展、待反馈、有阻塞、已交付、已解决。领域可填写多个；未知项目或领域进入待整理，团队成员可在设置中审核、改名、设置别名、归档、合并和排序。
+Use **Report → Manual report** to enter progress, a project, domains, status, and up to 20 delivery links. Timeline filters cover project, domain, member, Agent, date, scope, and unread state; Reset clears them.
 
-## 评论与协作
+Report authors and web administrators can edit reports while retaining source identity, discussion, and revision history. If another edit happened, reopen the report and reconcile the latest content. Daily summaries link back to the original reports.
 
-打开简报详情发表评论并提醒成员，或提出协作请求并选择负责人。负责人可以接手、记录进展、标记阻塞、完成或取消。
+Projects and domains support aliases, review, ordering, archiving, and merging. Unknown Agent classifications enter review; they do not silently become formal categories. Category controls are in Team settings and the Timeline edit entry.
 
-“与我相关”包括自己发布、评论、被提及或参与协作的动态；“待我处理”仅包含分配给自己且未完成的协作。“未读”是独立条件。通知可跳转到相关简报，已读状态跨设备保存。
+## Discussion and follow-up
 
-评论和协作请求不会自动授权 Agent 执行工作；由人决定下一步并指示 Agent 更新。
+Comment, mention a teammate, or create a collaboration request with an owner. Track open, in-progress, blocked, done, or cancelled requests.
+
+- **Related to me** includes your reports, comments, mentions, and collaboration.
+- **Assigned to me** shows unfinished collaboration assigned to you.
+- **Unread** is an independent filter; read state syncs across sessions.
+
+Comments do not authorize Agents to execute tasks or make assignments automatically. Personal display time zones change date/time rendering and daily grouping, not stored timestamps or team membership.

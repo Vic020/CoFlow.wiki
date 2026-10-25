@@ -1,15 +1,17 @@
-## 使用指南
+## CoFlow 0.1.3
 
-[[首页|Home]]
+[[Guide|Home]] · [[中文|Home-zh-CN]]
 
-[[快速开始|Quick-Start]]
+[[Quick start|Quick-Start]]
 
-[[Agent 上报|Agent-Reporting]]
+[[Agent reporting|Agent-Reporting]]
 
-[[团队协作|Team-Collaboration]]
+[[Team collaboration|Team-Collaboration]]
 
-[[常见问题|FAQ]]
+[[Personal settings|Personal-Settings]]
 
-[产品规划](https://github.com/users/Vic020/projects/1)
+[[Troubleshooting|FAQ]]
 
-[发布版本](https://github.com/Vic020/CoFlow/releases)
+[[Roadmap|Roadmap]]
+
+[GitHub Projects](https://github.com/users/Vic020/projects/1) · [Changelog](https://github.com/Vic020/CoFlow/blob/main/CHANGELOG.md)

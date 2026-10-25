@@ -1,35 +1,25 @@
-# 快速开始
+# Quick start
 
-适用版本：0.1.0。
+[English](Quick-Start) · [简体中文](Quick-Start-zh-CN)
 
-## 启动自己的实例
+## Try CoFlow
 
-本地开发需要 Node.js 24、Go 1.25 和 Docker。克隆仓库后：
+Open the [public demo](https://vic020.github.io/CoFlow/) with no sign-in, or run the local sample-data mode with Node.js 24 and Go 1.25:
 
 ```sh
 npm ci
-docker compose up -d db
+npm run dev:demo
 ```
 
-分别在两个终端启动：
+In a second terminal, run `npm run dev`, then open `http://127.0.0.1:3000/`. Public demo data resets on refresh; local demo data stays on your own machine.
 
-```sh
-DATABASE_URL='postgres://coflow:coflow_dev@127.0.0.1:5432/coflow?sslmode=disable' npm run dev:api
-```
+## Use a real team
 
-```sh
-npm run dev
-```
+Follow the [deployment guide](https://github.com/Vic020/CoFlow/blob/main/docs/DEPLOYMENT.md) or [development guide](https://github.com/Vic020/CoFlow/blob/main/docs/DEVELOPMENT.md) for PostgreSQL-backed team mode.
 
-访问 `http://127.0.0.1:3000`。以上数据库密码只适用于本机示例，公网部署使用自己的私密配置。只看示例可用 `npm run dev:demo` 替代团队模式后端；不要同时让两个后端占用 8080 端口。
+1. The instance operator configures `COFLOW_BOOTSTRAP_TOKEN` and privately shares the one-time initialization URL: `https://coflow.example.com/?token=<setup-token>`.
+2. Enter the team name, your team nickname, email, and a password of at least 8 characters. Missing or invalid setup tokens cannot initialize an instance.
+3. Use the team menu to switch teams or create another team, with its own nickname.
+4. In **Team settings → Invitations**, enter a member’s email and share the generated link privately. The page identifies the inviter and expected email suffix.
 
-公网环境按 [部署指南](https://github.com/Vic020/CoFlow/blob/main/docs/DEPLOYMENT.md) 配置域名、HTTPS、数据库隔离和备份。远程成员或云端 Agent 不能通过你电脑的 `127.0.0.1` 访问实例。
-
-## 创建团队与邀请成员
-
-1. 首次打开依次填写团队名、个人称呼、邮箱与密码，密码至少 8 位。
-2. 左上角团队菜单可切换团队或新建团队，每个团队可使用不同称呼。
-3. 在团队设置的“邀请”中输入受邀邮箱，复制一次性邀请链接，自己发送给对应成员。
-4. 受邀人使用完整链接加入，已有账号需验证原密码；邀请不是找回密码入口。
-
-邀请目前不自动发邮件。为保护首个管理员，公网空实例先限制访问，初始化后再向团队开放。
+Invitation links are single-use and expire after 7 days. Invitations are shared manually; automatic invitation emails and password recovery are not available. Existing accounts join using their existing password.
