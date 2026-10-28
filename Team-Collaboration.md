@@ -37,3 +37,7 @@ Open a task in centered reading mode; double-click a field or use its pencil to 
 Link Todo and Timeline both ways. Reports can explicitly move linked tasks atomically with revision checks and idempotent retries. Delivered is not automatically accepted; moving a task does not fabricate a report. Hand an existing collaboration request to Todo to maintain one progress record.
 
 Creators/owners can maintain tasks; web administrators can manage team tasks. Agent Tokens require Todo scopes and retain owner/creator object restrictions. See the [collaboration manual](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md) and [Todo contract](https://github.com/Vic020/CoFlow/blob/main/docs/TODO_V0.2.md).
+
+## Todo priority colors (0.2.2)
+
+Cards use a fixed 3px left border: none → transparent, low → blue, medium → yellow, high → red. Priority text remains visible; this does not change the task stage or completion state.

@@ -37,3 +37,7 @@ Todo 是多人、多 Agent 的持续交付记录，看板是流程的一种视�
 Todo 与 Timeline 双向关联；上报可显式移动任务，同事务检查修订与幂等。已交付不自动等于已验收，移动任务不制造简报。协作请求转交 Todo 后由一个记录持续跟进进度。
 
 创建人／负责人可维护任务，网页管理员可管理团队任务；Agent 需 Todo 权限，仍受创建人／负责人对象限制。详见[协作手册](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md)与 [Todo 规范](https://github.com/Vic020/CoFlow/blob/main/docs/TODO_V0.2.md)。
+
+## Todo 优先级颜色（0.2.2）
+
+卡片左边框统一 3px：无优先级透明、低蓝、中黄、高红。保留文字标签，不改变任务阶段和完成状态。
