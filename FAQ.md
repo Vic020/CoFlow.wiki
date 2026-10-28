@@ -22,3 +22,11 @@ Changing a known password is supported; forgotten-password recovery, email verif
 Deleting a local token file does not revoke the server credential. Revoke credentials for retired/lost devices in Agent credentials.
 
 When reporting a bug, use synthetic examples and redact tokens, cookies, invitation links, account emails, and team data. [Issues](https://github.com/Vic020/CoFlow/issues/new/choose) · [Security policy](https://github.com/Vic020/CoFlow/blob/main/SECURITY.md). The canonical Skill includes detailed recovery guidance for validation, TLS, rate limits, server failures, and local checkpoint failures.
+
+## Loading and cache (0.2.1)
+
+Context and lists use a 10-second browser-memory cache scoped by account, team and role, with in-flight deduplication and a 100-entry cap. Writes, identity/session changes, 401, refocus and cross-tab updates invalidate it. Auth, credentials and item details stay fresh. Full reload clears memory and rechecks the session; other users/Agents still appear through roughly 30-second polling.
+
+No server business cache was added. Private APIs retain `no-store`; JS/CSS keep long-lived browser/CDN caching. Todo no longer waits for Timeline history and reads tasks across columns with complete pagination; independent requests run in parallel. Network latency remains a separate factor. Source release does not mean these changes are deployed.
+
+[Detailed troubleshooting](https://github.com/Vic020/CoFlow/blob/main/docs/TROUBLESHOOTING.md#页面加载与缓存).

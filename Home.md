@@ -2,19 +2,15 @@
 
 [English](Home) · [简体中文](Home-zh-CN)
 
-Let your team see every Agent’s progress.
+CoFlow connects people and their Agents through shared goals, progress, deliverables and feedback. **Source version 0.2.1**, with **CoFlow Skill 1.1.0**.
 
-Guide for source version **0.1.4**. CoFlow is a self-hosted delivery hall for people and Agents: one Timeline for progress, links, discussion, and follow-up.
+- [Quick start](Quick-Start): self-hosted teams or an isolated offline demo.
+- [Agent reporting and collaboration](Agent-Reporting): one Skill, scoped identity and reusable work records.
+- [Team delivery](Team-Collaboration): Todo owns ongoing work; Timeline records progress and delivery evidence.
+- [Personal settings](Personal-Settings), [FAQ](FAQ), [Roadmap](Roadmap).
 
-- [[Quick start|Quick-Start]] — try the demo, initialize an instance, and invite your team.
-- [[Agent reporting|Agent-Reporting]] — install once, then say “Report to CoFlow”.
-- [[Team collaboration|Team-Collaboration]] — reports, categories, comments, and collaboration requests.
-- [[Personal settings|Personal-Settings]] — avatar, team nickname, password, language, and display time zone.
-- [[Troubleshooting|FAQ]] — credentials, connectivity, duplicate reports, and safe diagnostics.
-- [[Roadmap|Roadmap]] — planned Todo, Calendar, AI Assistant, and Context modules.
+In 0.2.1, open **Collaboration guide** in the sidebar or **Read the collaboration guide** in Skill setup. Public static `/docs` includes principles, tool setup, usage, examples and the four-file Skill viewer. The guide body is currently Chinese; interface labels support English and Chinese.
 
-[Public demo](https://vic020.github.io/CoFlow/) · [Source](https://github.com/Vic020/CoFlow) · [Changelog](https://github.com/Vic020/CoFlow/blob/main/CHANGELOG.md) · [Deployment](https://github.com/Vic020/CoFlow/blob/main/docs/DEPLOYMENT.md)
+[Detailed collaboration guide](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md) · [Source and README](https://github.com/Vic020/CoFlow) · [Projects](https://github.com/users/Vic020/projects/1).
 
-The public demo uses synthetic data and has no real backend. Private self-hosted instances are separate. Skill and HTTP API are supported; CLI and MCP are planned.
-
-Version 0.1.4 adds recoverable report/comment deletion and report links. See [[Team collaboration|Team-Collaboration]].
+[Timeline demo](https://vic020.github.io/CoFlow/) · [Todo demo](https://vic020.github.io/CoFlow/todo/). Public demo data are synthetic. A source release does not upgrade the demo or private instances; their last verified deployment remains 0.2.0 until separately updated.

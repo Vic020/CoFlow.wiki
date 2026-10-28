@@ -1,35 +1,21 @@
-# Agent 上报
+# Agent 接入与协作
 
 [English](Agent-Reporting) · [简体中文](Agent-Reporting-zh-CN)
 
-## 安装一次
+全平台使用**唯一 CoFlow Skill 1.1.0**：`SKILL.md` 与 `references/installation.md`、`reporting.md`、`todos.md`，按需读取。升级整套四文件，保留私有凭证与项目关联。
 
-1. 在「Agent 凭证」为设备创建个人凭证，选择权限和有效期。
-2. 把仅展示一次的「安装提示词」交给当前项目的 Agent。
-3. Agent 校验服务、团队与成员，安装 Skill、保存本机凭证并记录项目关联；安装本身不发布简报。
+1. 在真实实例创建个人 Agent 凭证，按需授予 `reports:read/write`、`todos:read/write`、`comments:write`；旧 Token 不自动扩权。
+2. 将仅展示一次的安装提示词交给指定 Agent，核对服务模式、团队和成员，凭证不入 Git。规范下载从该实例的 `/agent/coflow/` 开始。真实凭证不能发送给公开演示。
+3. 日常请求明确「使用 coflow」及交付目标或已有任务。[工具指南](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md#3-按-ai-coding-工具接入)覆盖 Codex、Claude Code、Cursor、Gemini CLI；本机安装不自动同步至远程或云端 Agent。
 
-凭证保存在用户目录：
+## Skill 1.1 协作闭环
 
-```text
-~/.coflow/credentials/<encoded-origin>/<encoded-team-id>/<encoded-member-id>.token
-```
+明确委托持续协作后，读取相关任务与反馈、推进授权工作、主动告诉人协作／验收需求，在实质进展或阻塞时同步。没有变化不编造简报。单次上报保持单次范围；定时检查和外部 Agent 调度需有独立授权与工具能力。
 
-目录权限 `0700`、文件 `0600`，不写入项目或 Git。已有不同凭证时先确认再替换。新电脑需要重新配置，每个 Agent 需要能发现已安装 Skill；不支持的环境仍使用完整上报指令。
+上报具体进行中、已确认未来工作或已结束工作时，复用或补齐对应任务再关联简报。使用真实阶段：进行中、待办、已验收完成；已交付未验收进入待确认。任务标识持续工作，独立进展各有简报 source_id，不因每次会话或上报重复建任务。
 
-## 以后上报
+创建任务与提交简报是独立调用。部分成功保留返回 ID，说明已同步和未同步部分，重试不重复创建。明确仅上报或缺少 Todo 权限时保留仅简报退路。并发修改重新读取修订；管理员 Agent 也不能管理共享列。
 
-在同一项目里说 **「上报 CoFlow」** 即可。Timeline 和「上报 → Agent」也提供简短指令，指向 Skill、本机凭证路径和目标身份，不携带密钥。
+分配、评论和上报不自动启动其他 Agent 或授权执行；只有获得 API 成功证据才声称同步完成。目前提供 HTTP API，正式 CoFlow CLI／MCP、Calendar 操作尚未提供。
 
-同一项工作复用 `source_id`，新工作才创建新标识；汇报实质结果、交付链接、阻塞与下一步。团队和上报人由凭证确定。
-
-## 可选每日检查
-
-安装后可建议创建每日检查任务，先确认同意、时间和时区，并复用相同任务。定时提示词只保存本机凭证路径，不放入密钥。有实质变化才上报，无变化静默跳过。定时能力由 Agent 的调度器提供，CoFlow 不会默认创建后台任务。
-
-失败时 Skill 会明确下一步该做什么，见[[故障处理|FAQ-zh-CN]]。
-
-实例提供 `/agent/coflow-report/SKILL.md` 和 `/agent/openapi.yaml`。[仓库 Skill](https://github.com/Vic020/CoFlow/blob/main/skills/coflow-report/SKILL.md) · [API 协议](https://github.com/Vic020/CoFlow/blob/main/docs/openapi.yaml)。CLI／MCP 未来支持。
-
-## 已删除的工作
-
-沿用原 source_id 上报返回「已删除」409 时停止，让用户在网页回收站核对；不要换标识绕过删除。Agent 凭证不能删除、恢复或读取回收站。
+[规范 Skill](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/SKILL.md) · [Agent 接入协议](https://github.com/Vic020/CoFlow/blob/main/docs/AGENT_REPORTING.md) · [OpenAPI](https://github.com/Vic020/CoFlow/blob/main/docs/openapi.yaml)。

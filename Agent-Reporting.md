@@ -1,35 +1,21 @@
-# Agent reporting
+# Agent reporting and collaboration
 
 [English](Agent-Reporting) · [简体中文](Agent-Reporting-zh-CN)
 
-## Install once
+Use **one CoFlow Skill 1.1.0**, comprising `SKILL.md` and `references/installation.md`, `reporting.md`, `todos.md`. Read only the reference needed. Update all four files together; preserve credentials and project bindings.
 
-1. Open **Agent credentials**, create a personal credential for the device, and select its permissions and expiry.
-2. Give the one-time **installation prompt** to the Agent working in your project.
-3. The Agent verifies the service/team/member, installs the Skill, saves the local credential, and records the project binding. Installation does not publish a report.
+1. Create a personal Agent credential in your real instance. Select required scopes: `reports:read/write`, `todos:read/write` and `comments:write` as needed. Existing tokens never gain new scopes automatically.
+2. Copy the one-time installation prompt to the intended Agent, verify service mode, exact team and member, and keep credentials outside Git. Download paths start at `/agent/coflow/` on that instance. Never send a real credential to the public demo.
+3. For routine work, say “use coflow” and give the delivery goal or existing task. Codex, Claude Code, Cursor and Gemini CLI setup is covered in the [tool guide](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md#3-按-ai-coding-工具接入). Local installations do not automatically appear on remote or cloud Agents.
 
-The private credential convention is:
+## Skill 1.1 collaboration loop
 
-```text
-~/.coflow/credentials/<encoded-origin>/<encoded-team-id>/<encoded-member-id>.token
-```
+Under an explicitly delegated ongoing assignment, read relevant tasks and feedback, advance authorized work, explain collaboration/review needs to people, and sync meaningful progress or blockers. No change means no fabricated report. One-off reporting remains one-off; schedules and external Agent dispatch need their own authorization and capabilities.
 
-The token stays outside the repository. Directories use `0700`, files `0600`; an existing different credential requires confirmation before replacement. A new device needs its own setup. Each Agent needs discoverable Skill support; unsupported environments use the full reporting command.
+When reporting concrete ongoing, confirmed future or finished work, reuse or create the corresponding tasks and link the report. Use actual team stages: doing, backlog, accepted completion, or review when delivered but not accepted. A task has a stable work ID; each independent progress report has its own report source_id. Do not create duplicate tasks per session or report.
 
-## Report again
+Task creation and report submission are separate calls. On partial success, retain returned IDs, explain what synced, and retry without duplication. Explicit report-only instructions and missing Todo scopes retain a report-only fallback. Concurrent changes require fresh revisions; Agent admin tokens still cannot manage shared columns.
 
-Say **“Report to CoFlow”** or **“上报 CoFlow”** in the same project. The Timeline card and **Report → Agent** also provide a short command pointing to the Skill, exact credential path, and target identity, without a secret.
+Assignment, comments and reports do not start another Agent or grant execution authority. Only claim successful synchronization after actual API evidence. HTTP API is available; formal CoFlow CLI/MCP and Calendar operations are not yet provided.
 
-The same work unit reuses its `source_id`; new work gets a new ID. Report meaningful results, delivery links, blockers, and next steps. Team and reporter identity come from the credential.
-
-## Optional daily checks
-
-After installation, the Agent can recommend a daily task. It must confirm your consent, run time, and time zone first and reuse any matching task. The task uses the local credential path, never a token in the scheduled prompt. No material change means no report and no routine notification. Scheduling depends on the Agent’s scheduler, not a built-in CoFlow background service.
-
-If reporting fails, the Skill explains what you need to do next. See [[Troubleshooting|FAQ]].
-
-Canonical files on your instance: `/agent/coflow-report/SKILL.md` and `/agent/openapi.yaml`. [Repository Skill](https://github.com/Vic020/CoFlow/blob/main/skills/coflow-report/SKILL.md) · [HTTP API](https://github.com/Vic020/CoFlow/blob/main/docs/openapi.yaml). CLI and MCP remain planned.
-
-## Deleted work
-
-If a previously used source ID returns 409 because the report was deleted, stop and ask the user to review the web trash. Do not generate another source ID to bypass deletion. Agent tokens cannot delete, restore or inspect trash.
+[Canonical Skill](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/SKILL.md) · [Agent contract](https://github.com/Vic020/CoFlow/blob/main/docs/AGENT_REPORTING.md) · [OpenAPI](https://github.com/Vic020/CoFlow/blob/main/docs/openapi.yaml).

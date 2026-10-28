@@ -2,16 +2,17 @@
 
 [English](Roadmap) · [简体中文](Roadmap-zh-CN)
 
-Source version **0.1.4** provides Timeline, collaboration, multilingual UI, personal settings, and reusable Agent reporting.
+Source **0.2.1** provides Todo/Timeline delivery, static Docs, Skill 1.1.0 and browser-memory caching.
 
 | Version | Status | Focus |
 | --- | --- | --- |
-| 0.1 | Available in source (0.1.4) | Progress, deliverables, collaboration, and Agent reporting |
-| 0.2 | Planned | Todo boards with customizable columns; manual and Agent management; project/domain filters |
-| 0.3 | Planned | Calendar and Gantt scheduling, Big Days, and version milestones |
-| 0.4 | Planned | AI Assistant across modules; custom API support, with DeepSeek first |
-| 0.5 | Planned | Context for important cross-module facts, decisions, and durable team knowledge |
+| 0.1 | Available | Timeline progress, delivery evidence and collaboration |
+| 0.2 | Available (0.2.1) | Shared delivery workflow, scoped Agent tasks, Todo/Timeline links, Docs and loading improvements |
+| 0.3 | Planned | Calendar/Gantt, Big Days and version milestones |
+| 0.4 | Planned | AI Assistant across modules, custom APIs, DeepSeek first |
+| 0.5 | Planned | Context for important facts, decisions and durable team knowledge |
+| 0.6 | Planned | Team/project/domain/member/Agent progress, task transitions and delivery trends linked to source events |
 
-No fixed release dates. [Detailed scope and acceptance criteria](https://github.com/Vic020/CoFlow/blob/main/docs/ROADMAP.md) · [GitHub Projects](https://github.com/users/Vic020/projects/1).
+No fixed dates. Completion follows acceptance evidence, not Release creation. Real-tool trials and capacity acceptance remain separate open work. [Source scope](https://github.com/Vic020/CoFlow/blob/main/docs/ROADMAP.md) · [Projects](https://github.com/users/Vic020/projects/1).
 
-A source update, a GitHub Release, and deployment are separate decisions. The public demo and private team instances are separate environments.
+Release, image publication, Pages and private deployment are separate states.

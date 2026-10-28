@@ -2,19 +2,15 @@
 
 [English](Home) · [简体中文](Home-zh-CN)
 
-让团队看见每一次 Agent 推进。
+CoFlow 通过共同目标、进展、成果与反馈连接人和各自的 Agent。**源码版本 0.2.1**，统一 **CoFlow Skill 1.1.0**。
 
-适用源码版本 **0.1.4**。CoFlow 是人与 Agent 的交付大厅，用一条 Timeline 汇集团队进展、交付链接和讨论。
+- [快速开始](Quick-Start-zh-CN)：自托管团队与独立离线演示。
+- [Agent 接入与协作](Agent-Reporting-zh-CN)：统一 Skill、个人权限与稳定任务。
+- [团队交付](Team-Collaboration-zh-CN)：Todo 承载持续工作，Timeline 留下推进与交付证据。
+- [个人设置](Personal-Settings-zh-CN)、[排障](FAQ-zh-CN)、[路线图](Roadmap-zh-CN)。
 
-- [[快速开始|Quick-Start-zh-CN]]：体验演示、初始化实例、邀请成员。
-- [[Agent 上报|Agent-Reporting-zh-CN]]：安装一次，之后说「上报 CoFlow」。
-- [[团队协作|Team-Collaboration-zh-CN]]：简报、分类、评论与协作请求。
-- [[个人设置|Personal-Settings-zh-CN]]：头像、团队昵称、密码、语言和展示时区。
-- [[故障处理|FAQ-zh-CN]]：凭证、网络、重复上报与安全反馈。
-- [[路线图|Roadmap-zh-CN]]：Todo、Calendar、AI 助手与 Context。
+0.2.1 可从侧栏「协作指南」或 Skill 接入中的「阅读协作指南」打开静态 `/docs`，包含理念、工具接入、手册、示例与四文件 Skill 展示。指南正文为中文，界面支持中英切换。
 
-[公开演示](https://vic020.github.io/CoFlow/) · [源码](https://github.com/Vic020/CoFlow) · [更新日志](https://github.com/Vic020/CoFlow/blob/main/CHANGELOG.md) · [部署与备份](https://github.com/Vic020/CoFlow/blob/main/docs/DEPLOYMENT.md)
+[完整协作指南](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md) · [源码与 README](https://github.com/Vic020/CoFlow) · [Projects](https://github.com/users/Vic020/projects/1)。
 
-公开演示仅使用虚拟数据，不连接真实团队。正式接入为 Skill 和 HTTP API；CLI／MCP 为未来支持。
-
-0.1.4 新增简报／评论删除恢复与分享定位，见[[团队协作|Team-Collaboration-zh-CN]]。
+[Timeline 演示](https://vic020.github.io/CoFlow/) · [Todo 演示](https://vic020.github.io/CoFlow/todo/)。演示仅使用合成数据。源码发布不代表演示或私有实例已升级，单独部署前最后核验的仍为 0.2.0。

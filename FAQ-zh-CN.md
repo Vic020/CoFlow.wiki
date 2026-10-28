@@ -22,3 +22,11 @@
 删除本机 token 不等于撤销服务端凭证，设备丢失或停用时应在凭证页撤销。
 
 反馈问题只用虚拟数据，排除 token、Cookie、有效邀请链接、成员邮箱和真实团队信息。[问题反馈](https://github.com/Vic020/CoFlow/issues/new/choose) · [安全说明](https://github.com/Vic020/CoFlow/blob/main/SECURITY.md)。Skill 还包含校验、TLS、限流、服务错误和本机检查点写入失败的详细恢复指引。
+
+## 加载与缓存（0.2.1）
+
+团队上下文与列表使用按账号、团队、角色隔离的 10 秒浏览器内存缓存，合并进行中请求，最多保留 100 项。写入、身份／会话变化、401、重新聚焦及跨标签更新会失效。认证、凭证和单项详情保持实时。完整刷新清空缓存并重验会话；其他成员／Agent 的更新仍通过约 30 秒轮询获取。
+
+没有增加服务器业务缓存。私有 API 继续 no-store，JS／CSS 保持浏览器和 CDN 长期缓存。Todo 不等待 Timeline 历史，跨列完整分页，独立请求并行。网络延迟仍需单独排查；源码发版不代表已部署这些优化。
+
+[详细排障](https://github.com/Vic020/CoFlow/blob/main/docs/TROUBLESHOOTING.md#页面加载与缓存)。

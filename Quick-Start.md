@@ -23,3 +23,5 @@ Follow the [deployment guide](https://github.com/Vic020/CoFlow/blob/main/docs/DE
 4. In **Team settings → Invitations**, enter a member’s email and share the generated link privately. The page identifies the inviter and expected email suffix.
 
 Invitation links are single-use and expire after 7 days. Invitations are shared manually; automatic invitation emails and password recovery are not available. Existing accounts join using their existing password.
+
+After upgrading to 0.2.1, open **Collaboration guide** in the sidebar for static Docs and the bundled Skill viewer. See the [complete guide](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md). Team mode uses PostgreSQL; offline demo changes reset on refresh and never call real APIs.

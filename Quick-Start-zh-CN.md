@@ -23,3 +23,5 @@ npm run dev:demo
 4. 在「团队设置 → 邀请」输入成员邮箱，私下分享邀请链接。页面会提示邀请人和邮箱后缀。
 
 邀请 7 天有效、只能使用一次，目前由用户手动发送。已有账号使用原密码加入；自动邀请邮件、找回密码暂未提供。
+
+升级到 0.2.1 后，从侧栏「协作指南」打开静态 Docs 及随实例提供的 Skill 展示。详见[完整指南](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md)。团队模式使用 PostgreSQL；离线演示刷新重置且不访问真实 API。

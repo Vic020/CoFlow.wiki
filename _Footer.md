@@ -1,3 +1,3 @@
-CoFlow · MIT · Source guide **0.1.4** · [Repository](https://github.com/Vic020/CoFlow) · [Report an issue](https://github.com/Vic020/CoFlow/issues/new/choose)
+CoFlow · MIT · Source guide **0.2.1** · [Repository](https://github.com/Vic020/CoFlow) · [Report an issue](https://github.com/Vic020/CoFlow/issues/new/choose)
 
 Examples and public demo data are synthetic. Never publish credentials or real team data.
