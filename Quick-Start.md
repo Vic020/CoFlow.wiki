@@ -2,16 +2,18 @@
 
 [English](Quick-Start) · [简体中文](Quick-Start-zh-CN)
 
+Current release 0.4.2 · Skill 1.4.0.
+
 ## Try CoFlow
 
-Open the [public demo](https://vic020.github.io/CoFlow/) with no sign-in, or run the local sample-data mode with Node.js 24 and Go 1.25:
+Open the [public demo](https://vic020.github.io/CoFlow/) with no sign-in — it runs on synthetic data only — or run the local sample-data mode with Node.js 24 and Go 1.25:
 
 ```sh
 npm ci
 npm run dev:demo
 ```
 
-In a second terminal, run `npm run dev`, then open `http://127.0.0.1:3000/`. Public demo data resets on refresh; local demo data stays on your own machine.
+In a second terminal, run `npm run dev`, then open `http://127.0.0.1:3000/`. Public demo data resets on refresh; local demo data stays on your own machine and never calls a real API.
 
 ## Use a real team
 
@@ -24,4 +26,4 @@ Follow the [deployment guide](https://github.com/Vic020/CoFlow/blob/main/docs/DE
 
 Invitation links are single-use and expire after 7 days. Invitations are shared manually; automatic invitation emails and password recovery are not available. Existing accounts join using their existing password.
 
-After upgrading to 0.2.2, open **Collaboration guide** in the sidebar for static Docs and the bundled Skill viewer. See the [complete guide](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md). Team mode uses PostgreSQL; offline demo changes reset on refresh and never call real APIs.
+After upgrading to 0.4.2, open **Collaboration guide** in the sidebar for static Docs and the bundled Skill viewer. **Calendar** adds Progress, Schedule and Gantt views; the **AI assistant** button on the right edge opens the panel. See the [complete guide](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md).

@@ -2,16 +2,18 @@
 
 [English](Quick-Start) · [简体中文](Quick-Start-zh-CN)
 
+当前版本 0.4.2 · Skill 1.4.0。
+
 ## 先体验
 
-直接打开[公开演示](https://vic020.github.io/CoFlow/)，无需登录。本机演示需要 Node.js 24、Go 1.25：
+直接打开[公开演示](https://vic020.github.io/CoFlow/)，无需登录，仅使用合成数据；本机演示需要 Node.js 24、Go 1.25：
 
 ```sh
 npm ci
 npm run dev:demo
 ```
 
-另开终端运行 `npm run dev`，访问 `http://127.0.0.1:3000/`。公开演示刷新后重置；本地演示仅保存在本机。
+另开终端运行 `npm run dev`，访问 `http://127.0.0.1:3000/`。公开演示刷新后重置；本地演示只保存在本机，不访问真实 API。
 
 ## 使用真实团队
 
@@ -24,4 +26,4 @@ npm run dev:demo
 
 邀请 7 天有效、只能使用一次，目前由用户手动发送。已有账号使用原密码加入；自动邀请邮件、找回密码暂未提供。
 
-升级到 0.2.2 后，从侧栏「协作指南」打开静态 Docs 及随实例提供的 Skill 展示。详见[完整指南](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md)。团队模式使用 PostgreSQL；离线演示刷新重置且不访问真实 API。
+升级到 0.4.2 后，从侧栏「协作指南」打开静态 Docs 及随实例提供的 Skill 展示；Calendar 新增进度、排期与甘特视图，右侧贴边的「AI 助手」按钮打开助手面板。详见[完整指南](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md)。

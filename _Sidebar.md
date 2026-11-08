@@ -1,4 +1,4 @@
-## CoFlow 0.2.2
+## CoFlow 0.4.2
 
 [[Guide|Home]] · [[中文|Home-zh-CN]]
 

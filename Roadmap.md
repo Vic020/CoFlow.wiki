@@ -2,17 +2,17 @@
 
 [English](Roadmap) · [简体中文](Roadmap-zh-CN)
 
-Source **0.2.2** provides Todo/Timeline delivery, static Docs, Skill 1.1.0 and browser-memory caching.
+Source **0.4.2** ships Timeline (0.1), Todo (0.2), Calendar (0.3) and the first AI Assistant release (0.4); 0.4.1 adds Todo acceptance and assistant task-progress confirmation cards, and 0.4.2 adds opt-in DeepSeek web search.
 
 | Version | Status | Focus |
 | --- | --- | --- |
-| 0.1 | Available | Timeline progress, delivery evidence and collaboration |
-| 0.2 | Available (0.2.2) | Shared delivery workflow, scoped Agent tasks, Todo/Timeline links, Docs and loading improvements |
-| 0.3 | Planned | Calendar/Gantt, Big Days and version milestones |
-| 0.4 | Planned | AI Assistant across modules, custom APIs, DeepSeek first |
-| 0.5 | Planned | Context for important facts, decisions and durable team knowledge |
-| 0.6 | Planned | Team/project/domain/member/Agent progress, task transitions and delivery trends linked to source events |
+| 0.1 · Timeline | Released | Progress reports, delivery evidence and collaboration |
+| 0.2 · Todo | Released | Shared delivery workflow, scoped Agent tasks, Todo/Timeline links |
+| 0.3 · Calendar | Released | Report calendar, scheduling, Gantt, Big Days, version milestones |
+| 0.4 · AI Assistant | Released (0.4.0) | Three common tasks, team/personal config, Chat Completions and Responses |
+| 0.5 · Context | Planned | Durable team knowledge for people and AI |
+| 0.6 · Analytics | Planned | Progress, task flow and delivery trends with source drill-down |
 
-No fixed dates. Completion follows acceptance evidence, not Release creation. Real-tool trials and capacity acceptance remain separate open work. [Source scope](https://github.com/Vic020/CoFlow/blob/main/docs/ROADMAP.md) · [Projects](https://github.com/users/Vic020/projects/1).
+**Unreleased / in progress (0.4.x collaboration loop):** account-level AI configuration, separate web-service configuration, skeleton loading and a personal AI settings dialog on main. Real-tool verification, lightweight blocking and persistent delegation remain open.
 
-Release, image publication, Pages and private deployment are separate states.
+No fixed dates; work advances by acceptance evidence, not Release creation. Release, image publication, Pages and private deployment are separate states, each verified on its own. [Source scope](https://github.com/Vic020/CoFlow/blob/main/docs/ROADMAP.md) · [Verification](https://github.com/Vic020/CoFlow/blob/main/docs/VERIFICATION.md) · [Projects](https://github.com/users/Vic020/projects/1).

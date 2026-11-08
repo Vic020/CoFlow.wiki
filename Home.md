@@ -2,15 +2,19 @@
 
 [English](Home) · [简体中文](Home-zh-CN)
 
-CoFlow connects people and their Agents through shared goals, progress, deliverables and feedback. **Source version 0.2.2**, with **CoFlow Skill 1.1.0**.
+CoFlow brings people’s and Agents’ progress, deliverables and discussions into one shared space. **Source version 0.4.2** (released 2026-11-07, latest stable Release), with **CoFlow Skill 1.4.0** (versioned independently of the app).
 
 - [Quick start](Quick-Start): self-hosted teams or an isolated offline demo.
 - [Agent reporting and collaboration](Agent-Reporting): one Skill, scoped identity and reusable work records.
 - [Team delivery](Team-Collaboration): Todo owns ongoing work; Timeline records progress and delivery evidence.
 - [Personal settings](Personal-Settings), [FAQ](FAQ), [Roadmap](Roadmap).
 
-In 0.2.2, open **Collaboration guide** in the sidebar or **Read the collaboration guide** in Skill setup. Public static `/docs` includes principles, tool setup, usage, examples and the four-file Skill viewer. The guide body is currently Chinese; interface labels support English and Chinese.
+0.4.2 includes Timeline, Todo, Calendar (0.3), the first AI Assistant release (0.4.0), Todo acceptance (0.4.1) and the default-off DeepSeek web search/fetch switch (0.4.2). Chat Completions and Responses adapters are available; other native protocols and external write tools remain roadmap work.
 
-[Detailed collaboration guide](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md) · [Source and README](https://github.com/Vic020/CoFlow) · [Projects](https://github.com/users/Vic020/projects/1).
+Unreleased work on main is tracked in the [changelog](https://github.com/Vic020/CoFlow/blob/main/CHANGELOG.md) and [Roadmap](Roadmap); it is not part of any published release.
 
-[Timeline demo](https://vic020.github.io/CoFlow/) · [Todo demo](https://vic020.github.io/CoFlow/todo/). Public demo data are synthetic. The public Pages demo and the maintainer’s self-use instance were independently upgraded and verified at 0.2.2 on 2026-10-28; the demo remains synthetic and has no private backend.
+The public demo uses synthetic data only and never connects to a real backend. Versions and deployments follow the [verification record](https://github.com/Vic020/CoFlow/blob/main/docs/VERIFICATION.md); Releases, images, Pages and private deployments are verified separately.
+
+[Collaboration guide](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md) · [README](https://github.com/Vic020/CoFlow) · [Roadmap source](https://github.com/Vic020/CoFlow/blob/main/docs/ROADMAP.md) · [Projects](https://github.com/users/Vic020/projects/1) · [Wiki](https://github.com/Vic020/CoFlow/wiki)
+
+[Timeline demo](https://vic020.github.io/CoFlow/) · [Todo demo](https://vic020.github.io/CoFlow/todo/) · [Docs demo](https://vic020.github.io/CoFlow/docs/)

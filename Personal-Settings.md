@@ -2,7 +2,7 @@
 
 [English](Personal-Settings) · [简体中文](Personal-Settings-zh-CN)
 
-Open the account menu at the bottom left.
+Open the account menu at the bottom left. Its footer shows the current application version — 0.4.2, the latest stable release (2026-11-07).
 
 ## Profile
 
@@ -20,6 +20,10 @@ The time-zone field supports region prefixes, city names, and fuzzy search. Use 
 
 Choose **Language** directly from the account menu. English and Simplified Chinese apply and save immediately. Interface text changes; your reports, names, comments, and categories keep their original content.
 
-Personal preferences follow your account across teams and sessions. Public/local demos do not expose real account or password editing.
+## AI service
 
-The bottom of the account menu shows the current application version.
+Open **Account menu → AI settings** (or **Settings → AI services**) to configure the assistant's model service, with a switch between your personal configuration and the team-shared one. Administrators maintain the team configuration for members of that space; your personal one is yours alone — other members and administrators cannot read or use it through the API.
+
+Choose the provider, Base URL, model, and API key; verify in the form, then save. Keys are encrypted and stored server-side by Go; responses return only a masked value, and keys never enter the model context, browser storage, or logs. The key account pays: the team key for shared configurations, your own account for personal ones.
+
+Personal preferences follow your account across teams and sessions. Public/local demos do not expose real account, password, or AI configuration editing.
