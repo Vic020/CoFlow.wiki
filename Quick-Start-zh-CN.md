@@ -2,7 +2,7 @@
 
 [English](Quick-Start) · [简体中文](Quick-Start-zh-CN)
 
-当前版本 0.4.2 · Skill 1.4.0。
+当前版本 0.4.3 · Skill 1.4.0。
 
 ## 先体验
 
@@ -26,4 +26,4 @@ npm run dev:demo
 
 邀请 7 天有效、只能使用一次，目前由用户手动发送。已有账号使用原密码加入；自动邀请邮件、找回密码暂未提供。
 
-升级到 0.4.2 后，从侧栏「协作指南」打开静态 Docs 及随实例提供的 Skill 展示；Calendar 新增进度、排期与甘特视图，右侧贴边的「AI 助手」按钮打开助手面板。详见[完整指南](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md)。
+升级到 0.4.3 后，从侧栏「协作指南」打开静态 Docs 及随实例提供的 Skill 展示；Calendar 新增进度、排期与甘特视图，右侧贴边的「AI 助手」按钮打开助手面板。模型与联网服务在账号菜单的「个人 AI 设定」中配置，团队共用配置保留在空间设置。详见[完整指南](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md)。

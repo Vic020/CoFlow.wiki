@@ -2,7 +2,7 @@
 
 [English](FAQ) · [简体中文](FAQ-zh-CN)
 
-Current release 0.4.2, Skill 1.4.0. Match the version shown in your account menu before comparing behaviour.
+Current release 0.4.3, Skill 1.4.0. Match the version shown in your account menu before comparing behaviour.
 
 | Symptom | Next step |
 | --- | --- |
@@ -21,6 +21,7 @@ Current release 0.4.2, Skill 1.4.0. Match the version shown in your account menu
 | A day in Calendar has no reports | An empty day means no visible report under the current filters, not that no work happened; check author, project and status filters. |
 | Task is complete but not accepted | Completion is not acceptance. Check whether the task requires structured acceptance and who the designated acceptor is. |
 | AI assistant has no usable service | Configure and verify a model service before chatting; an unverified connection cannot be saved. |
+| Web search has no usable config | Configure and verify web services under Personal AI settings (or workspace Settings for team), then enable web access for the turn; jobs and the offline demo stay offline. |
 
 Changing a known password is supported; forgotten-password recovery, email verification, automatic invitation emails, and administrator transfer are not available.
 
@@ -28,9 +29,9 @@ Deleting a local token file does not revoke the server credential. Revoke creden
 
 When reporting a bug, use synthetic examples and redact tokens, cookies, invitation links, account emails, and team data. [Issues](https://github.com/Vic020/CoFlow/issues/new/choose) · [Security policy](https://github.com/Vic020/CoFlow/blob/main/SECURITY.md). Skill 1.4.0 covers installation, reporting, Todo and Calendar references, with detailed recovery guidance for validation, TLS, rate limits, server failures, and local checkpoint failures.
 
-## Loading and cache (0.4.2)
+## Loading and cache (0.4.3)
 
-0.4.2 keeps async indicators in fixed slots instead of inserting in-flow loading rows: assistant management does not push the page down, Todo and page first loads keep their structure, and Timeline refreshes keep the current content visible. Stale responses for a previous team, filter or date are discarded. Full structure-matched skeleton first reads are part of the Unreleased work on main, not of 0.4.2.
+0.4.3 renders structure-matched skeletons on first reads of the workspace, Timeline, Todo, Calendar, settings and assistant lists; background refresh keeps valid content visible under a fixed progress strip instead of inserting a loading row or masking existing data. Stale responses for a previous team, filter or date are discarded.
 
 Lists use a 10-second browser-memory cache scoped by account, team and role, with in-flight deduplication and a 100-entry cap. Writes, identity/session changes, 401, refocus and cross-tab updates invalidate it; auth, credentials and item details stay fresh. Other users and Agents still appear through roughly 30-second polling, so the cache is not a live subscription.
 

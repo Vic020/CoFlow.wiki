@@ -2,7 +2,7 @@
 
 [English](Quick-Start) · [简体中文](Quick-Start-zh-CN)
 
-Current release 0.4.2 · Skill 1.4.0.
+Current release 0.4.3 · Skill 1.4.0.
 
 ## Try CoFlow
 
@@ -26,4 +26,4 @@ Follow the [deployment guide](https://github.com/Vic020/CoFlow/blob/main/docs/DE
 
 Invitation links are single-use and expire after 7 days. Invitations are shared manually; automatic invitation emails and password recovery are not available. Existing accounts join using their existing password.
 
-After upgrading to 0.4.2, open **Collaboration guide** in the sidebar for static Docs and the bundled Skill viewer. **Calendar** adds Progress, Schedule and Gantt views; the **AI assistant** button on the right edge opens the panel. See the [complete guide](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md).
+After upgrading to 0.4.3, open **Collaboration guide** in the sidebar for static Docs and the bundled Skill viewer. **Calendar** adds Progress, Schedule and Gantt views; the **AI assistant** button on the right edge opens the panel. Model and web-service configuration lives under the account menu's Personal AI settings, while workspace settings keep shared configuration. See the [complete guide](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md).

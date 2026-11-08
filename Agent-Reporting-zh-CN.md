@@ -2,7 +2,7 @@
 
 [English](Agent-Reporting) · [简体中文](Agent-Reporting-zh-CN)
 
-全平台使用**唯一 CoFlow Skill 1.4.0**，版本与应用 0.4.2（最新稳定版，2026-11-07）独立：`SKILL.md` 与 `references/installation.md`、`reporting.md`、`todos.md`、`calendar.md`，共 5 个文件。按需读取；升级时整套五文件一起更新，保留私有凭证、项目关联与映射。
+全平台使用**唯一 CoFlow Skill 1.4.0**，版本与应用 0.4.3（最新稳定版，2026-11-08）独立：`SKILL.md` 与 `references/installation.md`、`reporting.md`、`todos.md`、`calendar.md`，共 5 个文件。按需读取；升级时整套五文件一起更新，保留私有凭证、项目关联与映射。
 
 1. 在真实实例创建个人 Agent 凭证，按需授予 `reports:read/write`、`todos:read/write`、`comments:write`、`calendar:read/write`。旧 Token 不自动扩权；Calendar 权限要求实例实际部署对应接口。
 2. 将仅展示一次的安装提示词交给指定 Agent：先核对服务模式、团队和成员，再安装 Skill、私下保存凭证并记录项目关联。凭证不入 Git，规范下载从该实例的 `/agent/coflow/` 开始，真实凭证不能发送给公开演示。

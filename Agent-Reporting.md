@@ -2,7 +2,7 @@
 
 [English](Agent-Reporting) · [简体中文](Agent-Reporting-zh-CN)
 
-Use **one CoFlow Skill 1.4.0** — versioned separately from app 0.4.2 (latest stable, 2026-11-07): `SKILL.md` plus `references/installation.md`, `reporting.md`, `todos.md` and `calendar.md`. Read only the reference you need; update all five files together and keep existing credentials, bindings and mappings.
+Use **one CoFlow Skill 1.4.0** — versioned separately from app 0.4.3 (latest stable, 2026-11-08): `SKILL.md` plus `references/installation.md`, `reporting.md`, `todos.md` and `calendar.md`. Read only the reference you need; update all five files together and keep existing credentials, bindings and mappings.
 
 1. Create a personal Agent credential in your real instance. Select only the scopes you need: `reports:read/write`, `todos:read/write`, `comments:write`, `calendar:read/write`. Existing tokens never gain new scopes, and Calendar scopes need a build that actually exposes the Calendar endpoints.
 2. Copy the one-time installation prompt to the intended Agent. It verifies the service mode, exact team and member, installs the Skill, saves the credential privately and records the project binding. Keep credentials outside Git; download paths start at `/agent/coflow/`. Never send a real credential to the public demo.

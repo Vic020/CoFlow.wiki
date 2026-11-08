@@ -2,7 +2,7 @@
 
 [English](Team-Collaboration) · [简体中文](Team-Collaboration-zh-CN)
 
-0.4.2 (latest stable release, 2026-11-07) · Skill 1.4.0 · Node.js 24, Go 1.25.
+0.4.3 (latest stable release, 2026-11-08) · Skill 1.4.0 · Node.js 24, Go 1.25.
 
 ## Reports and focused views
 
@@ -50,4 +50,4 @@ Version nodes are team business plans: they never modify the repository `VERSION
 
 The **AI assistant** button on the right edge opens a panel; the panel top expands it into a standalone page. Three starting points — review project progress, schedule task times, tidy a delivery report — fill the prompt instead of running as background jobs. The assistant reads only current-team objects and returns links back to them.
 
-Every write arrives as a confirmation card: scheduling shows old and new times, a report draft stays editable, and canceling writes nothing. Batch scheduling runs at most eight cards one by one; one failure does not hide the others and the batch is not atomic. It reuses each module's permissions through your web session; Agent Tokens gain nothing, and it cannot delete, manage members or dispatch other Agents. See the [AI assistant manual](https://github.com/Vic020/CoFlow/blob/main/docs/ASSISTANT_V0.4.md).
+Every write arrives as a confirmation card: scheduling shows old and new times, a report draft stays editable, and canceling writes nothing. Batch scheduling runs at most eight cards one by one; one failure does not hide the others and the batch is not atomic. It reuses each module's permissions through your web session; Agent Tokens gain nothing, and it cannot delete, manage members or dispatch other Agents. Since 0.4.3, model and web-service configuration is opened from the account menu's Personal AI settings; workspace settings keep shared configuration, and web access stays opt-in per turn. See the [AI assistant manual](https://github.com/Vic020/CoFlow/blob/main/docs/ASSISTANT_V0.4.md).
