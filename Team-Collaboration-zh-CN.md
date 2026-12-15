@@ -2,7 +2,9 @@
 
 [English](Team-Collaboration) · [简体中文](Team-Collaboration-zh-CN)
 
-0.4.3（最新稳定版，2026-11-08）· Skill 1.4.0 · Node.js 24、Go 1.25。
+## 从 Activity 开始
+
+「最近动态」列出当前空间里你有权查看的成员活动。「我的动作」单独列出自己操作的记录。在简报详情点击「关注」，或通过「管理星标」管理关注。在「星标动态」查看相关变化。消息已读后，仍可在待回应列表处理协作请求。
 
 ## 简报与筛选
 
@@ -26,19 +28,19 @@
 
 详情可复制链接和 source_id，需登录与当前团队权限；无权时提示不可用。
 
-## Todo 协同交付（0.2）
+## Todo 协同交付
 
 Todo 记录持续交付，看板只是其中一种视图。任务保留单一负责人、项目／领域、优先级、截止日期、链接、评论与历史；共享列支持完成语义与归档迁移。任务默认居中阅读，双击字段或用铅笔编辑；新建任务整合手动、Agent、Skill、API 入口，「一键管理」只复制指令。
 
 Todo 与 Timeline 双向关联：上报可在同一事务内移动关联任务，并检查修订、支持幂等重试。已交付不等于已验收，移动任务不制造简报。优先级用固定 3px 左边框：无透明、低蓝、中黄、高红，标签保留。
 
-## Todo 验收（0.4.1）
+## Todo 验收
 
 任务可启用结构化验收：成员提交，由指定验收人在原任务通过或退回，退回表示需要继续处理。提交绑定提交时的任务修订，之后任务有改动即失效，需要重新提交。旧的完成操作不能绕过验收；AI 助手只能准备提交／撤回确认卡，不能代为通过或退回。
 
-创建人／负责人可维护任务，网页管理员可管理团队任务；Agent 仍受创建人／负责人限制。详见 [Todo 规范](https://github.com/Vic020/CoFlow/blob/main/docs/TODO_V0.2.md)、[任务验收](https://github.com/Vic020/CoFlow/blob/main/docs/TODO_ACCEPTANCE.md) 与[协作手册](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md)。
+创建人／负责人可维护任务，网页管理员可管理团队任务；Agent 可执行的操作取决于凭证范围、任务权限和有效委托。详见 [Todo 规范](https://github.com/Vic020/CoFlow/blob/main/docs/TODO_V0.2.md)、[任务验收](https://github.com/Vic020/CoFlow/blob/main/docs/TODO_ACCEPTANCE.md) 与[协作手册](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md)。
 
-## Calendar（0.3）
+## Calendar
 
 Calendar 把已有工作投影到日期上，不复制数据。默认进入「进度」（英文界面 Reports），按展示时区以 `created_at` 展示真实简报；选日阅读当天简报，再进入原简报讨论与关联任务。正常上报不需要额外建日历事件。
 
@@ -46,8 +48,14 @@ Calendar 把已有工作投影到日期上，不复制数据。默认进入「�
 
 版本节点是团队业务计划，不修改仓库 `VERSION`、不创建 Git 标签、不发版也不部署。Agent 使用随附的 Calendar 参考文件，需要 `calendar:read`／`calendar:write`，旧凭证不扩权。详见 [Calendar 手册](https://github.com/Vic020/CoFlow/blob/main/docs/CALENDAR_V0.3.md)。
 
-## AI 助手（0.4.0）
+## Context 与 Data
 
-页面右侧贴边的「AI 助手」按钮打开面板，面板顶部可展开为独立页。三个入口（查看进度、安排任务时间、整理交付简报）只把请求填入输入框，不是后台任务。助手只读取当前团队对象，并回带原模块链接。
+将简报、任务或日历节点作为知识来源。AI 提取计划支持增量、历史回顾和整理存量。先筛选来源、检查已覆盖的记录和所选数量，再确认处理。来源变化后重新核对知识的有效性。详见 [Context 指南](https://github.com/Vic020/CoFlow/blob/main/docs/CONTEXT.md)。
 
-写入先生成确认卡：排期显示新旧时间，简报草稿可继续编辑，取消不写数据。批量排期最多八张卡逐项执行，一项失败不影响其他结果，也不代表整批原子提交。助手通过网页会话复用各模块权限；Agent 凭证不获新能力，也不能删除、管理成员或调度其他 Agent。0.4.3 起，模型与联网服务在账号菜单的「个人 AI 设定」中配置，团队共用配置保留在空间设置；联网默认关闭、需每轮主动开启。详见 [AI 助手手册](https://github.com/Vic020/CoFlow/blob/main/docs/ASSISTANT_V0.4.md)。
+用 [Data](https://github.com/Vic020/CoFlow/blob/main/docs/STATISTICS.md) 区分当前任务快照和选定期间的变化。点开指标核对原记录。修改统计筛选不会改变任务状态。
+
+## AI 助手
+
+在已配置模型的空间打开 AI。排期、简报与任务变更需按操作卡片核对后执行。在「运行任务」查看进度和失败项。Activity 的个人 AI 总结按模块更新，可重试失败模块并保留此前成功的内容。模型调用可能消耗所选服务的额度。
+
+[个人设置](Personal-Settings-zh-CN) · [CLI 协作](Agent-Reporting-zh-CN) · [协作指南](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md)

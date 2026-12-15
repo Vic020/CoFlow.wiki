@@ -1,27 +1,52 @@
-# Agent reporting and collaboration
+# Agent workflow
 
 [English](Agent-Reporting) · [简体中文](Agent-Reporting-zh-CN)
 
-Use **one CoFlow Skill 1.4.0** — versioned separately from app 0.4.3 (latest stable, 2026-11-08): `SKILL.md` plus `references/installation.md`, `reporting.md`, `todos.md` and `calendar.md`. Read only the reference you need; update all five files together and keep existing credentials, bindings and mappings.
+[CLI guide](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/references/cli.md) · [All 126 commands](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/references/cli-commands.md) · [Skill installation](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/references/installation.md) · [OpenAPI](https://github.com/Vic020/CoFlow/blob/main/docs/openapi.yaml)
 
-1. Create a personal Agent credential in your real instance. Select only the scopes you need: `reports:read/write`, `todos:read/write`, `comments:write`, `calendar:read/write`. Existing tokens never gain new scopes, and Calendar scopes need a build that actually exposes the Calendar endpoints.
-2. Copy the one-time installation prompt to the intended Agent. It verifies the service mode, exact team and member, installs the Skill, saves the credential privately and records the project binding. Keep credentials outside Git; download paths start at `/agent/coflow/`. Never send a real credential to the public demo.
-3. For routine work, say “use coflow” and give the delivery goal or existing task. Codex, Claude Code, Cursor and Gemini CLI setup is in the [tool guide](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md#3-按-ai-coding-工具接入). A local installation does not reach remote or cloud Agents by itself.
+## Verify the target
 
-## Skill 1.4 collaboration loop
+[Pair the CLI](Quick-Start) or install the unified **CoFlow Skill 1.7.0** for the intended Agent. Keep the token and project binding private. Check `coflow whoami --json` for identity, workspace, scopes and server capabilities. Examples assume one verified workspace. Replace sample IDs before use.
 
-Under an explicitly delegated assignment, read the relevant tasks, reports and feedback, advance authorized work, tell people which review or help is needed, and sync meaningful progress or blockers. A one-off report stays one-off. No change means no fabricated report; schedules, background monitoring and external Agent dispatch need separate authorization and tools.
+## Follow changes
 
-Report concrete ongoing, confirmed future or finished work with the matching task: reuse or create it and link the report. Use the team's real stages — doing, backlog, accepted completion, and review when delivered but not accepted. A task has a stable work ID; each independent progress report has its own report source_id, and task and report IDs stay independent. Corrections and retries reuse the original report; new progress on a later reporting day is a new report even in the same session.
+Reading requires `activity-v1`, `activity:read` and access to the underlying records. Following, unfollowing or marking messages read also requires `activity:write`. Older credentials keep their original scopes. The follow and unfollow examples change your personal subscriptions.
 
-Task creation and report submission are separate calls. On partial success, keep returned IDs, say what synced, and retry without duplicating. Explicit report-only instructions or missing Todo scopes keep a report-only fallback. Concurrent changes need fresh revisions; Agent admin tokens still cannot manage shared columns or the web trash. Assignment, comments and reports do not start another Agent or grant execution authority — claim synchronization only with API evidence. HTTP API and this Skill are supported; CLI and MCP are not provided.
+```sh
+coflow activity list --view recent --project PROJECT_ID --limit 50
+coflow activity follows
+coflow activity follow --kind todo --id TODO_ID
+coflow activity list --view starred
+coflow inbox list --view response
+coflow activity unfollow --kind todo --id TODO_ID
+```
 
-## Capability discovery and incremental feedback (0.4.1)
+Use the returned cursor for the next page. A read message can still have an open collaboration request.
 
-When `/meta.agent_capabilities` advertises `context-v1` or `changes-v1`, resume through the incremental handoff: read `GET /api/v1/agent/context` for a verified project or task, and read `GET /api/v1/agent/changes` from a saved cursor before re-reading the changed originals. Older services keep the module workflow. A cursor is not durable knowledge, a new session is not a new task, and an event grants no execution authority.
+## Take over a task
 
-## Task acceptance (0.4.1)
+```sh
+coflow todo list --project PROJECT_ID
+coflow handoff read --todo TODO_ID
+coflow todo show --id TODO_ID
+coflow help todo schedule --json
+coflow help report upsert --json
+```
 
-Where `/meta.agent_capabilities` advertises `todo-review-v1`, a task can carry optional acceptance criteria and one designated reviewer. The maintainer submits a review with delivery evidence (withdrawable while pending); only that reviewer approves or requests changes, and the task keeps its submission, decision and evidence history. Completion follows that acceptance — passing tests or a saved report are not acceptance, and direct moves cannot bypass a configured review.
+1. Reuse the original task. Read revisions and the board before changing assignment, dates or status. After a conflict, reread and reconcile.
+2. Use one stable operation ID for retries. Give each new progress report its own `source_id`, reuse it for corrections and link the original task. Check both links after delivery.
+3. Submit the evidence to the designated reviewer when required. Only that reviewer can accept or request changes. Assignment alone does not start an external Agent.
+4. Resume with `handoff changes` from your saved cursor and reread changed records. Save the next cursor only after processing the page.
 
-[Canonical Skill](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/SKILL.md) · [Agent contract](https://github.com/Vic020/CoFlow/blob/main/docs/AGENT_REPORTING.md) · [OpenAPI](https://github.com/Vic020/CoFlow/blob/main/docs/openapi.yaml).
+## Check a browser decision
+
+Commands marked **Browser** can use `--prepare` for a local draft. With `cli-requests-v1`, use `--submit` to register a request. This example requests a project merge. Review the target and file before using it.
+
+```sh
+coflow catalog merge --kind project --id OLD --file merge.json --submit
+coflow request status --id REQUEST_ID
+```
+
+Paste the full JSON into **Agent credentials → Review CLI request**. Check the account, workspace and exact changes, then approve or reject. Query with the original credential. Pending requests expire after 30 minutes. Receipts are retained for 30 days. Status checks return a limited HTTP result and never repeat the operation. If the outcome is unknown, check the original object first.
+
+[Reporting](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/references/reporting.md) · [Todo](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/references/todos.md) · [Calendar](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/references/calendar.md) · [Context](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/references/context.md)

@@ -2,7 +2,7 @@
 
 [English](Personal-Settings) · [简体中文](Personal-Settings-zh-CN)
 
-从左下角账号菜单进入，菜单底部显示当前版本：0.4.3，最新稳定版（2026-11-08）。
+从左下角账号菜单打开个人设置。菜单底部显示当前应用版本。
 
 ## 资料
 
@@ -28,4 +28,10 @@
 
 个人偏好随账号跨团队保存；公开及本地演示不提供真实账号、密码或 AI 配置修改。
 
-[使用指南](https://github.com/Vic020/CoFlow/blob/main/docs/USAGE.md#6-个人信息) · [AI 助手手册](https://github.com/Vic020/CoFlow/blob/main/docs/ASSISTANT_V0.4.md) · [独立联网服务](https://github.com/Vic020/CoFlow/blob/main/docs/WEB_SERVICES.md)。
+## Agent 凭证
+
+在「Agent 凭证」中连接 CLI、审查 CLI 请求或管理本人的凭证。按模块选择最小权限。评论读取复用简报或任务的读取权限。关注状态读写需要额外的 Activity 权限和来源访问权。撤销不再使用的凭证后，使用该凭证的 Agent 需重新授权。
+
+[CLI 使用指南](Agent-Reporting-zh-CN)
+
+[使用指南](https://github.com/Vic020/CoFlow/blob/main/docs/USAGE.md) · [AI 助手手册](https://github.com/Vic020/CoFlow/blob/main/docs/ASSISTANT_V0.4.md) · [独立联网服务](https://github.com/Vic020/CoFlow/blob/main/docs/WEB_SERVICES.md)。

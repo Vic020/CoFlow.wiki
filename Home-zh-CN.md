@@ -2,19 +2,19 @@
 
 [English](Home) · [简体中文](Home-zh-CN)
 
-CoFlow 将人与 Agent 的进展、交付和讨论汇集到同一个空间。**源码版本 0.4.3**（2026-11-08 发布，最新稳定 Release），统一 **CoFlow Skill 1.4.0**（与应用版本独立计版）。
+[CoFlow 0.8.0](https://github.com/Vic020/CoFlow/releases/tag/v0.8.0) · [Skill 1.7.0](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/SKILL.md) · [体验演示](https://vic020.github.io/CoFlow/)
 
-- [快速开始](Quick-Start-zh-CN)：自托管团队与独立离线演示。
-- [Agent 接入与协作](Agent-Reporting-zh-CN)：统一 Skill、个人权限与稳定任务记录。
-- [团队交付](Team-Collaboration-zh-CN)：Todo 承载持续工作，Timeline 留下推进与交付证据。
-- [个人设置](Personal-Settings-zh-CN)、[排障](FAQ-zh-CN)、[路线图](Roadmap-zh-CN)。
+在 **Todo** 明确任务，在 **Calendar** 安排时间，用 **Timeline** 关联进展和交付证据，再提交验收。将决定沉淀到 **Context**，在 **Activity** 跟进变化。
 
-0.4.3 包含 Timeline、Todo、Calendar、AI 助手、Todo 验收、独立联网服务（Tavily、DeepSeek、Exa、Firecrawl）与结构骨架加载。个人 AI 设定位于账号菜单、跨本人空间沿用；团队共用配置保留在空间设置中。
+| 想做什么 | 从这里开始 |
+| --- | --- |
+| 体验示例或加入团队 | [快速开始](Quick-Start-zh-CN) |
+| 使用终端或接入编程 Agent | [Agent 协作](Agent-Reporting-zh-CN) · [126 条 CLI 命令](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/references/cli-commands.md) |
+| 交接任务、检查成果 | [团队协作](Team-Collaboration-zh-CN) |
+| 设置语言、时区和 AI 服务 | [个人设置](Personal-Settings-zh-CN) |
+| 排查权限与审批问题 | [常见问题](FAQ-zh-CN) |
+| 查看已发布功能和后续计划 | [路线图](Roadmap-zh-CN) · [项目看板](https://github.com/users/Vic020/projects/1) |
 
-真实服务商账户、计费、外部 MCP 与跨会话／容量验收仍与发布分开，详见[验证记录](https://github.com/Vic020/CoFlow/blob/main/docs/VERIFICATION.md)。
+**0.8 新增**　通过 CLI 关注项目、成员、简报和任务。使用原凭证查询网页审批结果，查询不会重复执行操作。
 
-公开演示只使用合成数据，不连接真实后端。版本与部署以[验证记录](https://github.com/Vic020/CoFlow/blob/main/docs/VERIFICATION.md)为准；Release、镜像、Pages 与私有部署分别核对。
-
-[协作指南](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md) · [README](https://github.com/Vic020/CoFlow/blob/main/README.zh-CN.md) · [路线图源码](https://github.com/Vic020/CoFlow/blob/main/docs/ROADMAP.md) · [Projects](https://github.com/users/Vic020/projects/1) · [Wiki](https://github.com/Vic020/CoFlow/wiki/Home-zh-CN)
-
-[Timeline 演示](https://vic020.github.io/CoFlow/) · [Todo 演示](https://vic020.github.io/CoFlow/todo/) · [Docs 演示](https://vic020.github.io/CoFlow/docs/)
+[中文说明](https://github.com/Vic020/CoFlow/blob/main/README.zh-CN.md) · [更新记录](https://github.com/Vic020/CoFlow/blob/main/CHANGELOG.md) · [验收记录](https://github.com/Vic020/CoFlow/blob/main/docs/VERIFICATION.md)

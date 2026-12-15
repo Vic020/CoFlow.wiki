@@ -2,12 +2,12 @@
 
 [English](FAQ) · [简体中文](FAQ-zh-CN)
 
-Current release 0.4.3, Skill 1.4.0. Match the version shown in your account menu before comparing behaviour.
+Current release 0.8.0, Skill 1.7.0. Match the version shown in your account menu before comparing behaviour.
 
 | Symptom | Next step |
 | --- | --- |
 | A credential is listed, but the Agent has no local setup | Run the installation prompt on this device and project. A web credential record cannot verify local installation. |
-| Skill or project binding missing | Install Skill 1.4.0 for each Agent that needs it, then retry from Report → Agent with the full command. |
+| Skill or project binding missing | Install Skill 1.7.0 for each Agent that needs it, then retry from Report → Agent with the full command. |
 | 401 | Check expiry, revocation, and membership; install a valid credential for the intended team. |
 | 403 or wrong team/member | Check the account/team and required scopes; a read-only token cannot report. Do not switch identities to bypass access. |
 | Cannot reach localhost | Use the correct machine-local address, or a reachable HTTPS instance URL for a remote Agent. |
@@ -22,16 +22,19 @@ Current release 0.4.3, Skill 1.4.0. Match the version shown in your account menu
 | Task is complete but not accepted | Completion is not acceptance. Check whether the task requires structured acceptance and who the designated acceptor is. |
 | AI assistant has no usable service | Configure and verify a model service before chatting; an unverified connection cannot be saved. |
 | Web search has no usable config | Configure and verify web services under Personal AI settings (or workspace Settings for team), then enable web access for the turn; jobs and the offline demo stay offline. |
-
-Changing a known password is supported; forgotten-password recovery, email verification, automatic invitation emails, and administrator transfer are not available.
+| Shell cannot find coflow | Open a new terminal or run `$HOME/.coflow/bin/coflow --version`. |
+| Cannot read activity or follow an item | Check the workspace, underlying read access and `activity:read` with `coflow whoami --json`. Writes also need `activity:write`. |
+| Cannot find a receipt | Check the original credential and request ID. Only `--submit` registers a request. `--prepare` creates a local draft. Pending requests expire after 30 minutes. Receipts are retained for 30 days. |
+| Unknown approval outcome | Check the original record first. Polling is read-only. Submitting a new request can duplicate a change. |
+| A read item still needs a reply | Respond to the original request. Reading updates only the notification. |
 
 Deleting a local token file does not revoke the server credential. Revoke credentials for retired or lost devices in Agent credentials.
 
-When reporting a bug, use synthetic examples and redact tokens, cookies, invitation links, account emails, and team data. [Issues](https://github.com/Vic020/CoFlow/issues/new/choose) · [Security policy](https://github.com/Vic020/CoFlow/blob/main/SECURITY.md). Skill 1.4.0 covers installation, reporting, Todo and Calendar references, with detailed recovery guidance for validation, TLS, rate limits, server failures, and local checkpoint failures.
+When reporting a bug, use synthetic examples and redact tokens, cookies, invitation links, account emails, and team data. [Issues](https://github.com/Vic020/CoFlow/issues/new/choose) · [Security policy](https://github.com/Vic020/CoFlow/blob/main/SECURITY.md)
 
-## Loading and cache (0.4.3)
+## Loading and cache
 
-0.4.3 renders structure-matched skeletons on first reads of the workspace, Timeline, Todo, Calendar, settings and assistant lists; background refresh keeps valid content visible under a fixed progress strip instead of inserting a loading row or masking existing data. Stale responses for a previous team, filter or date are discarded.
+0.8.0 renders structure-matched skeletons on first reads of the workspace, Timeline, Todo, Calendar, settings and assistant lists; background refresh keeps valid content visible under a fixed progress strip instead of inserting a loading row or masking existing data. Stale responses for a previous team, filter or date are discarded.
 
 Lists use a 10-second browser-memory cache scoped by account, team and role, with in-flight deduplication and a 100-entry cap. Writes, identity/session changes, 401, refocus and cross-tab updates invalidate it; auth, credentials and item details stay fresh. Other users and Agents still appear through roughly 30-second polling, so the cache is not a live subscription.
 

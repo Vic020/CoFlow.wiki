@@ -2,28 +2,29 @@
 
 [English](Quick-Start) · [简体中文](Quick-Start-zh-CN)
 
-Current release 0.4.3 · Skill 1.4.0.
+## Try the demo
 
-## Try CoFlow
+Open the [offline demo](https://vic020.github.io/CoFlow/) and follow a task from [Todo](https://vic020.github.io/CoFlow/todo/) to [Calendar](https://vic020.github.io/CoFlow/calendar/). Pages uses synthetic records only. It has no team API, sign-in or real model connection.
 
-Open the [public demo](https://vic020.github.io/CoFlow/) with no sign-in — it runs on synthetic data only — or run the local sample-data mode with Node.js 24 and Go 1.25:
+## Join a team
+
+Accept an invitation from your team administrator. Confirm the workspace and project before creating your first task. If you operate the instance, follow the [deployment guide](https://github.com/Vic020/CoFlow/blob/main/docs/DEPLOYMENT.md) for PostgreSQL and first administrator setup. For local development, use the [development guide](https://github.com/Vic020/CoFlow/blob/main/docs/DEVELOPMENT.md).
+
+## Connect the CLI
+
+Linux x64 and Apple Silicon macOS packages include SHA-256 checksums on the [Release page](https://github.com/Vic020/CoFlow/releases/tag/v0.8.0). Review the [installer](https://github.com/Vic020/CoFlow/blob/main/scripts/install-cli.sh) before running it.
 
 ```sh
-npm ci
-npm run dev:demo
+curl --disable -fsSL --proto '=https' --proto-redir '=https' https://raw.githubusercontent.com/Vic020/CoFlow/main/scripts/install-cli.sh | bash
 ```
 
-In a second terminal, run `npm run dev`, then open `http://127.0.0.1:3000/`. Public demo data resets on refresh; local demo data stays on your own machine and never calls a real API.
+The script checks the archive, installs in `~/.coflow/bin` and configures Bash, Zsh or Fish. Open a new terminal. Replace the sample origin and team ID with values from your instance.
 
-## Use a real team
+```sh
+coflow --version
+export COFLOW_URL=https://coflow.example.com
+coflow auth login --space TEAM_ID
+coflow whoami --space TEAM_ID --json
+```
 
-Follow the [deployment guide](https://github.com/Vic020/CoFlow/blob/main/docs/DEPLOYMENT.md) or [development guide](https://github.com/Vic020/CoFlow/blob/main/docs/DEVELOPMENT.md) for PostgreSQL-backed team mode.
-
-1. The instance operator configures `COFLOW_BOOTSTRAP_TOKEN` and privately shares the one-time initialization URL: `https://coflow.example.com/?token=<setup-token>`.
-2. Enter the team name, your team nickname, email, and a password of at least 8 characters. Missing or invalid setup tokens cannot initialize an instance.
-3. Use the team menu to switch teams or create another team, with its own nickname.
-4. In **Team settings → Invitations**, enter a member’s email and share the generated link privately. The page identifies the inviter and expected email suffix.
-
-Invitation links are single-use and expire after 7 days. Invitations are shared manually; automatic invitation emails and password recovery are not available. Existing accounts join using their existing password.
-
-After upgrading to 0.4.3, open **Collaboration guide** in the sidebar for static Docs and the bundled Skill viewer. **Calendar** adds Progress, Schedule and Gantt views; the **AI assistant** button on the right edge opens the panel. Model and web-service configuration lives under the account menu's Personal AI settings, while workspace settings keep shared configuration. See the [complete guide](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md).
+Open the pairing page printed by the CLI. Check the account, workspace and requested permissions before approving. Check the returned identity before continuing. [Agent workflow](Agent-Reporting) · [Installation options](https://github.com/Vic020/CoFlow/blob/main/docs/CLI_RELEASE.md) · [Troubleshooting](FAQ)

@@ -2,28 +2,29 @@
 
 [English](Quick-Start) · [简体中文](Quick-Start-zh-CN)
 
-当前版本 0.4.3 · Skill 1.4.0。
+## 体验演示
 
-## 先体验
+打开[离线演示](https://vic020.github.io/CoFlow/)，从 [Todo](https://vic020.github.io/CoFlow/todo/) 选一条任务，到 [Calendar](https://vic020.github.io/CoFlow/calendar/) 查看排期。Pages 只提供合成数据，不提供团队 API、账号登录或真实模型调用。
 
-直接打开[公开演示](https://vic020.github.io/CoFlow/)，无需登录，仅使用合成数据；本机演示需要 Node.js 24、Go 1.25：
+## 加入团队
+
+通过管理员发来的邀请加入，确认工作空间和项目后再创建任务。自建实例请按[部署指南](https://github.com/Vic020/CoFlow/blob/main/docs/DEPLOYMENT.md)配置 PostgreSQL 并初始化首位管理员。本地开发参考[开发指南](https://github.com/Vic020/CoFlow/blob/main/docs/DEVELOPMENT.md)。
+
+## 连接 CLI
+
+[发布页](https://github.com/Vic020/CoFlow/releases/tag/v0.8.0)提供 Linux x64 和 Apple Silicon macOS 归档以及 SHA-256 校验文件。执行前可先[查看安装脚本](https://github.com/Vic020/CoFlow/blob/main/scripts/install-cli.sh)。
 
 ```sh
-npm ci
-npm run dev:demo
+curl --disable -fsSL --proto '=https' --proto-redir '=https' https://raw.githubusercontent.com/Vic020/CoFlow/main/scripts/install-cli.sh | bash
 ```
 
-另开终端运行 `npm run dev`，访问 `http://127.0.0.1:3000/`。公开演示刷新后重置；本地演示只保存在本机，不访问真实 API。
+脚本校验归档并安装到 `~/.coflow/bin`，为 Bash、Zsh 或 Fish 配置 PATH。打开新终端，将示例地址和团队 ID 换为自己实例的信息。
 
-## 使用真实团队
+```sh
+coflow --version
+export COFLOW_URL=https://coflow.example.com
+coflow auth login --space TEAM_ID
+coflow whoami --space TEAM_ID --json
+```
 
-按[部署指南](https://github.com/Vic020/CoFlow/blob/main/docs/DEPLOYMENT.md)或[开发指南](https://github.com/Vic020/CoFlow/blob/main/docs/DEVELOPMENT.md)启动 PostgreSQL 团队模式。
-
-1. 实例维护者配置 `COFLOW_BOOTSTRAP_TOKEN`，私下提供一次性初始化链接：`https://coflow.example.com/?token=<setup-token>`。
-2. 填写团队名、团队昵称、邮箱及至少 8 位密码。缺少或错误的初始化 token 无法创建首个管理员。
-3. 左上角团队菜单可切换或新建团队，不同团队使用不同昵称。
-4. 在「团队设置 → 邀请」输入成员邮箱，私下分享邀请链接。页面会提示邀请人和邮箱后缀。
-
-邀请 7 天有效、只能使用一次，目前由用户手动发送。已有账号使用原密码加入；自动邀请邮件、找回密码暂未提供。
-
-升级到 0.4.3 后，从侧栏「协作指南」打开静态 Docs 及随实例提供的 Skill 展示；Calendar 新增进度、排期与甘特视图，右侧贴边的「AI 助手」按钮打开助手面板。模型与联网服务在账号菜单的「个人 AI 设定」中配置，团队共用配置保留在空间设置。详见[完整指南](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md)。
+打开终端给出的配对页面。先核对账号、空间和权限，再确认授权。回到终端核对返回的身份后继续。[Agent 协作](Agent-Reporting-zh-CN) · [其他安装方式](https://github.com/Vic020/CoFlow/blob/main/docs/CLI_RELEASE.md) · [常见问题](FAQ-zh-CN)

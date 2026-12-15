@@ -2,19 +2,19 @@
 
 [English](Home) · [简体中文](Home-zh-CN)
 
-CoFlow brings people’s and Agents’ progress, deliverables and discussions into one shared space. **Source version 0.4.3** (released 2026-11-08, latest stable Release), with **CoFlow Skill 1.4.0** (versioned independently of the app).
+[CoFlow 0.8.0](https://github.com/Vic020/CoFlow/releases/tag/v0.8.0) · [Skill 1.7.0](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/SKILL.md) · [Try the demo](https://vic020.github.io/CoFlow/)
 
-- [Quick start](Quick-Start): self-hosted teams or an isolated offline demo.
-- [Agent reporting and collaboration](Agent-Reporting): one Skill, scoped identity and reusable work records.
-- [Team delivery](Team-Collaboration): Todo owns ongoing work; Timeline records progress and delivery evidence.
-- [Personal settings](Personal-Settings), [FAQ](FAQ), [Roadmap](Roadmap).
+Start with a task in **Todo**. Put its dates on **Calendar**, link progress and delivery evidence in **Timeline**, then submit the result for review. Keep decisions in **Context** and follow changes in **Activity**.
 
-0.4.3 includes Timeline, Todo, Calendar, the AI Assistant, Todo acceptance, independent web services (Tavily, DeepSeek, Exa, Firecrawl) and structure-matched skeleton loading. Personal AI settings live in the account menu and follow your account across workspaces; workspace settings keep shared configuration.
+| I want to… | Start here |
+| --- | --- |
+| Explore sample data or join a team | [Quick start](Quick-Start) |
+| Use a terminal or connect a coding Agent | [Agent workflow](Agent-Reporting) · [126 CLI commands](https://github.com/Vic020/CoFlow/blob/main/skills/coflow/references/cli-commands.md) |
+| Coordinate a handoff or review delivery | [Team collaboration](Team-Collaboration) |
+| Change language, time zone or AI services | [Personal settings](Personal-Settings) |
+| Resolve a permission or approval problem | [Troubleshooting](FAQ) |
+| See what shipped and what comes next | [Roadmap](Roadmap) · [Project board](https://github.com/users/Vic020/projects/1) |
 
-Real provider accounts, billing, external MCP and cross-session/capacity checks remain separate from the release; see the [verification record](https://github.com/Vic020/CoFlow/blob/main/docs/VERIFICATION.md).
+**New in 0.8** — Follow projects, members, reports and tasks from the CLI. Use the original credential to check a browser review without repeating the operation.
 
-The public demo uses synthetic data only and never connects to a real backend. Versions and deployments follow the [verification record](https://github.com/Vic020/CoFlow/blob/main/docs/VERIFICATION.md); Releases, images, Pages and private deployments are verified separately.
-
-[Collaboration guide](https://github.com/Vic020/CoFlow/blob/main/docs/COLLABORATION_GUIDE.md) · [README](https://github.com/Vic020/CoFlow) · [Roadmap source](https://github.com/Vic020/CoFlow/blob/main/docs/ROADMAP.md) · [Projects](https://github.com/users/Vic020/projects/1) · [Wiki](https://github.com/Vic020/CoFlow/wiki)
-
-[Timeline demo](https://vic020.github.io/CoFlow/) · [Todo demo](https://vic020.github.io/CoFlow/todo/) · [Docs demo](https://vic020.github.io/CoFlow/docs/)
+[English README](https://github.com/Vic020/CoFlow/blob/main/README.md) · [Release history](https://github.com/Vic020/CoFlow/blob/main/CHANGELOG.md) · [Verification](https://github.com/Vic020/CoFlow/blob/main/docs/VERIFICATION.md)

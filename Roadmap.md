@@ -2,17 +2,26 @@
 
 [English](Roadmap) · [简体中文](Roadmap-zh-CN)
 
-Source **0.4.3** ships Timeline (0.1), Todo (0.2), Calendar (0.3) and the AI Assistant (0.4.0). Since then, 0.4.1 added Todo acceptance and the collaboration loop, 0.4.2 added opt-in DeepSeek web search, and 0.4.3 adds account-level personal AI settings, independent web services and skeleton loading.
+[0.8.0 release](https://github.com/Vic020/CoFlow/releases/tag/v0.8.0) · [Project board](https://github.com/users/Vic020/projects/1) · [Implementation plan](https://github.com/Vic020/CoFlow/blob/main/docs/ROADMAP.md)
 
-| Version | Status | Focus |
+## Delivered
+
+| Version | Result |
+| --- | --- |
+| 0.1–0.3 | Timeline reports and discussions, Todo boards, Calendar schedules and Gantt |
+| 0.4 | AI conversations, confirmation cards and structured task reviews |
+| 0.5 | [Source-linked Context](https://github.com/Vic020/CoFlow/issues/6), [blocking dependencies](https://github.com/Vic020/CoFlow/issues/4) and [revocable delegation](https://github.com/Vic020/CoFlow/issues/5) |
+| 0.6 | [Data](https://github.com/Vic020/CoFlow/issues/7) metrics, grouping and drill-down to visible records |
+| 0.7 | Rust CLI, device login, Activity, personal AI summaries and read-only conversation sharing |
+| 0.8 | [CLI Activity and follows](https://github.com/Vic020/CoFlow/issues/8), assignment, scheduling, discussion, delivery review and [browser request status](https://github.com/Vic020/CoFlow/issues/9) |
+
+## Next two cycles
+
+Each cycle covers 14 calendar days in Asia/Shanghai. Dates are inclusive. Release decisions follow acceptance.
+
+| Cycle | Week 1 | Week 2 |
 | --- | --- | --- |
-| 0.1 · Timeline | Released | Progress reports, delivery evidence and collaboration |
-| 0.2 · Todo | Released | Shared delivery workflow, scoped Agent tasks, Todo/Timeline links |
-| 0.3 · Calendar | Released | Report calendar, scheduling, Gantt, Big Days, version milestones |
-| 0.4 · AI Assistant | Released (0.4.0–0.4.3) | Three common tasks, account/team config, independent web services, Chat Completions and Responses |
-| 0.5 · Context | Planned | Durable team knowledge for people and AI |
-| 0.6 · Analytics | Planned | Progress, task flow and delivery trends with source drill-down |
+| [0.9](https://github.com/Vic020/CoFlow/milestone/6) | Dec 28, 2026 – Jan 3, 2027 · [Remote MCP OAuth and revocation](https://github.com/Vic020/CoFlow/issues/10) | Jan 4–10 · [Shared AI usage budgets](https://github.com/Vic020/CoFlow/issues/11) |
+| [0.10](https://github.com/Vic020/CoFlow/milestone/7) | Jan 11–17 · [Context review and validity metrics](https://github.com/Vic020/CoFlow/issues/12) | Jan 18–24 · [Filtered CSV export](https://github.com/Vic020/CoFlow/issues/13) |
 
-**Open work:** real provider accounts, billing and capacity checks, external MCP, and cross-session/capacity acceptance remain separate from release status; lightweight blocking and persistent delegation are still being designed. 0.5 Context and 0.6 Analytics remain planned.
-
-No fixed dates; work advances by acceptance evidence, not Release creation. Release, image publication, Pages and private deployment are separate states, each verified on its own. [Source scope](https://github.com/Vic020/CoFlow/blob/main/docs/ROADMAP.md) · [Verification](https://github.com/Vic020/CoFlow/blob/main/docs/VERIFICATION.md) · [Projects](https://github.com/users/Vic020/projects/1).
+[Cross-tool and cross-member handoff with remote MCP](https://github.com/Vic020/CoFlow/issues/2) and [network, capacity and recovery checks](https://github.com/Vic020/CoFlow/issues/3) remain open outside these cycles. [Additional live provider testing](https://github.com/Vic020/CoFlow/issues/1) was dropped from the plan. [Verification](https://github.com/Vic020/CoFlow/blob/main/docs/VERIFICATION.md) distinguishes real DeepSeek calls from simulated protocol tests.

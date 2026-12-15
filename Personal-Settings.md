@@ -2,7 +2,7 @@
 
 [English](Personal-Settings) · [简体中文](Personal-Settings-zh-CN)
 
-Open the account menu at the bottom left. Its footer shows the current application version — 0.4.3, the latest stable release (2026-11-08).
+Open the account menu at the bottom left. Its footer shows the installed version.
 
 ## Profile
 
@@ -28,4 +28,10 @@ Model services choose the provider, Base URL, model ID, and API key; verify in t
 
 Personal preferences follow your account across teams and sessions. Public/local demos do not expose real account, password, or AI configuration editing.
 
-[Usage guide](https://github.com/Vic020/CoFlow/blob/main/docs/USAGE.md#6-个人信息) · [AI assistant guide](https://github.com/Vic020/CoFlow/blob/main/docs/ASSISTANT_V0.4.md) · [Web services](https://github.com/Vic020/CoFlow/blob/main/docs/WEB_SERVICES.md).
+## Agent credentials
+
+Use Agent credentials to connect the CLI, review CLI requests or manage your credentials. Choose the minimum scopes per module. Reading comments uses report or task read permissions. Follows require Activity scopes and access to the source. Revoke unused credentials. Agents using a revoked credential must be authorized again.
+
+[CLI workflow](Agent-Reporting)
+
+[Usage guide](https://github.com/Vic020/CoFlow/blob/main/docs/USAGE.md) · [AI assistant guide](https://github.com/Vic020/CoFlow/blob/main/docs/ASSISTANT_V0.4.md) · [Web services](https://github.com/Vic020/CoFlow/blob/main/docs/WEB_SERVICES.md).
